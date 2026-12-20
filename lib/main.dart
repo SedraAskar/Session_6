@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'views/home_view.dart';
+import 'views/red_to_yellow_view.dart';
 
 void main() {
   runApp(const MyApp());
@@ -14,7 +15,8 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: 
       false,
-      home: HomeView(),
+      // home: HomeView(),
+      home: RedToYellowView(),
     );
   }
 }
