@@ -15,8 +15,8 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: 
       false,
-      // home: HomeView(),
-      home: RedToYellowView(),
+      home: HomeView(),
+      // home: RedToYellowView(),
     );
   }
 }
