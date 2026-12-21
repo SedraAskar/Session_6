@@ -1,6 +1,8 @@
+import 'package:flutter_app_session_5/views/app_routes.dart';
+import 'package:flutter_app_session_5/views/crypto_view.dart';
+import 'package:flutter_app_session_5/views/detail_view.dart';
 import 'package:material_ui/material_ui.dart';
-import 'views/home_view.dart';
-import 'views/red_to_yellow_view.dart';
+
 
 void main() {
   runApp(const MyApp());
@@ -15,7 +17,12 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: 
       false,
-      home: HomeView(),
+      initialRoute: AppRoutes.crypto,
+      routes:{
+        AppRoutes.crypto :(context) => const CryptoView(),
+        AppRoutes.detail :(context) => const DetailView(),
+      }
+      // home: HomeView(),
       // home: RedToYellowView(),
     );
   }
