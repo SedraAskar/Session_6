@@ -125,6 +125,7 @@ class ProfileInfo extends StatelessWidget{
 
 
 class HomeView extends StatefulWidget{
+  const HomeView({super.key});
   @override
   State<StatefulWidget> createState() => _HomeViewState();
 

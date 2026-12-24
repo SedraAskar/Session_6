@@ -34,7 +34,13 @@ class _CryptoViewState extends State<CryptoView>{
             ),
             title: Text(crypto.name),
             subtitle: Text(crypto.symbol),
-            trailing: Text('\$${crypto.price.toStringAsFixed(2)}'
+            trailing: Row(
+              children: [
+                Text('\$${crypto.price.toStringAsFixed(2)}'
+            ),
+            Icon(Icons.favorite
+            ),
+            ],
             ),
             onTap: (){
               Navigator.pushNamed(

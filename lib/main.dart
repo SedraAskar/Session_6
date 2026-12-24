@@ -1,11 +1,15 @@
-import 'package:flutter_app_session_5/views/app_routes.dart';
-import 'package:flutter_app_session_5/views/crypto_view.dart';
-import 'package:flutter_app_session_5/views/detail_view.dart';
+import 'package:flutter_app_session_5/controllers/counter_provider_controller.dart';
+import 'package:flutter_app_session_5/views/counter_view.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 
 void main() {
-  runApp(const MyApp());
+  runApp(const ProviderScope(
+    child: MyApp(),
+  ),
+  );
+ 
 }
 
 class MyApp extends StatelessWidget {
@@ -17,12 +21,12 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: 
       false,
-      initialRoute: AppRoutes.crypto,
-      routes:{
-        AppRoutes.crypto :(context) => const CryptoView(),
-        AppRoutes.detail :(context) => const DetailView(),
-      }
-      // home: HomeView(),
+      // initialRoute: AppRoutes.crypto,
+      // routes:{
+      //   AppRoutes.crypto :(context) => const CryptoView(),
+      //   AppRoutes.detail :(context) => const DetailView(),
+      // }
+      home: CounterView(),
       // home: RedToYellowView(),
     );
   }
