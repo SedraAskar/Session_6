@@ -1,9 +1,10 @@
 //import 'package:flutter_app_session_5/views/counter_view.dart';
+import 'package:flutter_app_session_5/views/items_details_view.dart';
+import 'package:flutter_app_session_5/views/pharmacy_items_view.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_app_session_5/views/app_routes.dart';
-import 'package:flutter_app_session_5/views/crypto_view.dart';
-import 'package:flutter_app_session_5/views/detail_view.dart';
+
 
 void main() {
   runApp(const ProviderScope(
@@ -22,10 +23,11 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: 
       false,
-      initialRoute: AppRoutes.crypto,
+      initialRoute: AppRoutes.pharmacyItems,
       routes:{
-        AppRoutes.crypto :(context) => const CryptoView(),
-        AppRoutes.detail :(context) => const DetailView(),
+        AppRoutes.pharmacyItems :(context) => const PharmacyItemsView(),
+        AppRoutes.itemsDetails :(context) => const ItemsDetailsView(),
+        
       }
       //home: CounterView(),
       // home: RedToYellowView(),
